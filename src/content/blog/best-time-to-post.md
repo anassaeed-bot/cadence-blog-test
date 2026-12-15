@@ -1,7 +1,7 @@
 ---
 title: "Best time to post"
 description: "Short."
-keywords: ["posting"]
+keywords: ["best time to post on social media", "when to post on instagram", "social media posting schedule", "posting times for cafes"]
 date: 2026-10-20
 ---
 
