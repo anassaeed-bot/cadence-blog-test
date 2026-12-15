@@ -1,3 +1,7 @@
+---
+keywords: ["tiktok for restaurants", "restaurant tiktok ideas", "food videos for tiktok", "restaurant marketing"]
+---
+
 # TikTok for restaurants: getting started
 
 TikTok has become a discovery engine for food. People search it for places to eat the way they used to search maps and review sites, and a single video can fill a small restaurant for a week. You don't need a big budget or a production team to start; you need a phone, good light and a willingness to show what happens in your kitchen.
