@@ -1,6 +1,7 @@
 ---
-title: "How we grew our local coffee shop following on social media from zero to five thousand followers in just one year without ads"
+title: "How We Grew Our Coffee Shop to 5,000 Followers"
 date: 2026-11-18
+description: "How Brightside Coffee went from zero to 5,000 followers in a year without ads: steady posting, barista videos and a local giveaway."
 ---
 
 When we opened Brightside Coffee, we had no followers and no budget for ads. A year later we have five thousand followers across Instagram, TikTok and Facebook, and many of our regulars found us online first.
