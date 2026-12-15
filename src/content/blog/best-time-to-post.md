@@ -5,7 +5,7 @@ keywords: ["posting"]
 date: 2026-10-20
 ---
 
-Everyone wants to know the best time to post on social media. The honest answer is that it depends on your audience, but there are patterns that hold for most local businesses, and you can find your own best times in a few weeks.
+Everyone wants to know the best time to post on social media. The honest answers is that it depends on your audience, but there are patterns that hold for most local businesses, and you can find your own best times in a few weeks.
 
 ![](/images/posting-times-chart.png)
 
