@@ -1,4 +1,8 @@
-# TikTok for restaurants: getting started
+---
+title: "TikTok for Restaurants: A Simple Guide to Getting Started"
+description: "How restaurants can use TikTok to fill tables: what to film during service, how to start strong and how to turn views into visits."
+keywords: ["tiktok for restaurants", "restaurant tiktok ideas", "food videos for tiktok"]
+---
 
 TikTok has become a discovery engine for food. People search it for places to eat the way they used to search maps and review sites, and a single video can fill a small restaurant for a week. You don't need a big budget or a production team to start; you need a phone, good light and a willingness to show what happens in your kitchen.
 
@@ -25,3 +29,14 @@ Aim for three to five videos a week. The more you post, the more chances you hav
 Put your address and opening hours in your profile. Mention your location in captions and tag it on every video. When a video does well, make a follow-up that answers the most common questions from the comments.
 
 TikTok rewards restaurants that post regularly and show real food made by real people. Start filming during service this week and see what your customers love.
+
+## Frequently asked questions
+
+### What should a restaurant post on TikTok first?
+Start with close-ups of your best dish being plated. They are short, easy to film during service and make people hungry.
+
+### How often should a restaurant post on TikTok?
+Three to five videos a week is enough to grow steadily.
+
+### Do trending sounds matter?
+They help reach, but only use trends that fit your food and your team.
