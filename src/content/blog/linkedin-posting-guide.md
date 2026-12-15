@@ -1,6 +1,7 @@
 ---
 title: "LinkedIn for local business owners"
 date: 2026-12-01
+keywords: ["linkedin for small business owners", "linkedin posting tips", "b2b catering leads", "personal brand for owners"]
 ---
 
 LinkedIn is not only for job seekers and big companies. For local business owners it is a place to build a reputation, meet suppliers and partners, and find corporate customers such as offices that order catering or coffee for their teams.
