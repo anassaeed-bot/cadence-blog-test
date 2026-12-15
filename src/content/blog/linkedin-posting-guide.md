@@ -10,3 +10,5 @@ The best LinkedIn posts from owners are personal and practical. Share what you l
 Post two or three times a week on weekday mornings, when people are at their desks. Comment on posts from local businesses and customers too; conversations in the comments build relationships faster than your own posts alone.
 
 Over a few months, a steady LinkedIn presence makes you the person people think of when they need what you offer in your area.
+
+Updated directly on GitHub.
