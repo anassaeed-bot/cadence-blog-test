@@ -1,6 +1,8 @@
 ---
-title: "Instagram tips for small businesses"
+title: "Instagram Tips for Small Businesses: 7 Ways to Grow"
 date: 2026-10-02
+keywords: ["instagram tips for small businesses", "instagram marketing", "instagram reels for business", "local business marketing", "coffee shop instagram"]
+description: "Practical Instagram tips for small businesses: show your team, use Reels for reach, post on a steady rhythm and turn comments into customers."
 ---
 
 Instagram is still one of the best places for a small business to be seen. People scroll it every day, and a coffee shop, a salon or a local bakery can reach hundreds of nearby customers without paying for ads. The trick is to post consistently and to make every post feel like it belongs to you.
